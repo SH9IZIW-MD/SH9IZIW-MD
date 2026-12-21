@@ -1,10 +1,13 @@
+
 {
-  "name": "sh9izw-md-bot",
+  "name": "sh9iziw-md-bot",
   "version": "1.0.0",
   "description": "My WhatsApp MD Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
-  "dependencies": {}
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }
